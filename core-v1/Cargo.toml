@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = ["crates/wasm-det", "crates/rito", "crates/rito-vectors"]
+exclude = ["guests", "zk"]
+
+[workspace.package]
+version = "1.0.0-rc1"
+edition = "2021"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+wasmparser = { version = "0.262", default-features = false, features = ["validate", "std", "features"] }
+envelope = { git = "https://github.com/dover-labs/envelope.git", tag = "v1.0.0-rc1"  }
+envelope-jev = { git = "https://github.com/dover-labs/envelope.git", tag = "v1.0.0-rc1"  }
+ark-groth16 = { version = "0.5", default-features = false }
+ark-bn254 = { version = "0.5", default-features = false, features = ["curve"] }
+ark-ec = { version = "0.5", default-features = false }
+ark-ff = { version = "0.5", default-features = false }
+ark-serialize = { version = "0.5", default-features = false }
+ark-relations = { version = "0.5", default-features = false }
+ark-snark = { version = "0.5", default-features = false }
+ark-std = { version = "0.5", default-features = false }

@@ -1,0 +1,12 @@
+# RISC Zero programs for Rito (spec sec. 5.2 zkVMs, sec. 8.2 `e1` route). Built on Linux with
+# rzup's toolchain (cargo-risczero 3.0.6); not part of the main workspace.
+[workspace]
+resolver = "2"
+members = ["host", "methods", "shrink"]
+
+[profile.dev]
+opt-level = 3
+
+[profile.release]
+debug = 1
+lto = true

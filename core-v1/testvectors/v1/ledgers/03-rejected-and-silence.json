@@ -1,0 +1,630 @@
+{
+  "about": "A rejected challenge and a silent one each suspend the window; the challenge cap holds; finality comes after the suspended time.",
+  "artifacts": [
+    "1142dc4fbf8a1876adeee539225984cc85d8947794ab4c19d59a2dece2158733"
+  ],
+  "deployment": {
+    "chain": "local:rejected",
+    "package": "local"
+  },
+  "entries": [
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "2bc2800b3316e009209ffd757dab19ccf0ae84bc7ae90654e1e81712d270f653",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:b6fc96191abd27af2a51ed32e9ccd9cca8e991d5969b9b42fedb39b9abcccde4",
+          "value": "qUOAKJqaWWQr+LxtqniOFJjMfXss4+RVnlXo1oGCwtLI3lqY0336iCCCPGL36DPW2aB9BMZ0KTXi96iBtSbvDg=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "54b0d81d0fa7d00e4a7d600dfaba6f2b22035b22fe335e17edf5f9aa5bb05074",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:1faafa4917e1772df20a66aedc542ae87a9028a6ae78460fa7b0e61229dc9cf3",
+          "value": "2Eg4/9anFlOE2+9pvvu/ddZLsg43JL9kuE240Yb2w1QMnCLYnhEksnbsk+60JZfHq+KDmAXoUEn+L/eicolUBw=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "a15f3f3ef6ca069be68e88c7ac13423754f1fb95c9076b3ec424cc94a9ffcef1",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:39884b4fb0b64144d2e4081fbb0884cd1a52c062446cdefd2407184fd3e61dce",
+          "value": "iKOmK+wlr98QCPv87DMzY7RDFEAHDgLX/inFon+uCNjxJ8haYThHTsqm+d3EU8OPLpzLqMR6Nhudeq0vdt5sDQ=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "a7f6dfaf8f38b89ba8ce649b594f91e4d01fdc57f9c9493df43b5e50a9987367",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:2b61f0ec7a2b23523274ba3f5b0a4a9e66f75a1165e11ced25862d8a1692761d",
+          "value": "9tcmSUMOQFPXL8rhFpqlUquptDxtOJ5kJGBr7VKZBWVRzMg88myRA10xW2FqHjp+15o6SZ+RJ1odfoFsEc3VBw=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "b2a942ff4c98718bed76e255987f6d59b1a72d3b2cd2510003e6170ac63a9ffb",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:805afc760d1b35019da554257cf3fed2bb92c944ada3d5017039569e27f311b2",
+          "value": "spLfp/gEmkHrat5GoIdQrvwdVDFpTo1JeN1/W7xTTtAOvFK1AxqdUSfIwdvqHBYcC90VUeDj174g1J9tcFr9Ag=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "d62f016a1efd1e4fdf793eb42cd84471e1ba9f0cf04d1287b5cc71f616287cb8",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:0ae90e360e0ade84eaf8937fefe729d2d81e21c707f80c55001495421c3dac78",
+          "value": "m3XDjShL5/nJy9zck6FclraxzaWZA/Sgq6beKf1Gz22moC8yDjl64THNvza3XQLFvqfxN0XgxnxEpzemg5mvBg=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "34b4d9043156cb6dcf0beb0a2949b7559c940d2bcb6dbe8c53a9b30278e3a746",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:f7b7676c94df7e8fd9998e38f9fff04d8588b00d1801764e3f1877a3feae4477",
+          "value": "27Ish5C4UD7vM1lwyIjboDsc8WVb7rNB0l0OgeAotFi3XOhiRb22GJZPEW6SmXp1EO3PBthDlotcdvTGyzzeAA=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "12a41592c8b7c17d4059e7b29b61e8ff96c7415f2f803348f2f017e05b9ea1da",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:0a29bdf95ea7825092c530451b29f99f6365f264488a81eee93ef72f2d0b6957",
+          "value": "QLTAa8wcSNQGTUnSKl2VhkPNs7lW61QasaNA7i3IW3RCHUq8y6bpPTrsmuH5EVlIv+T/CnoHHIncyc8sQnBxBg=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "af06a3e3291714e4f356c19c9b15cd1951ec6e6662aa77be07547f289383341d",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:a3c761e56d55f45e06a31c3c7e32f79cfba417d3e2e2397767ef5a453f35ffe7",
+          "value": "655ja/sywwNVWwFvnOHi6ZJ93jbeI2q7hCUxDU+0zn0azfywBCChMUffLxc4UrvEPUxVoo7tjEy6q9gCc217CA=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "e2fe2a39b7326642827d6d82d497622cd6c297fe78270eaa436b01f086b6f3cb",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:b41fd894f96ec8adca19a85feb4f33462fc2eb7d977fdf0113955a54084d08ba",
+          "value": "JNzZpobSLjGQuOas0DtHFrzcMSx4hZTsR4nWELcWLzNBijwR1DXVZ+ZM52uS0iQ8etPG5gkdLvD2NE+8z9eCCQ=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "5b6489c9c7fd0dcf50545e7c164886ef40491ec06c7f1b123041797e8117535e",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:c0742a797bd5374378f26a371f35e61b32c0d0cc8fc9b76f5c3ee1949a61555a",
+          "value": "/kFqbBql10LDT6dzESDZ73A0UtLjYZDXF+NfJ3Hjdkpgr23apSEMiPOL3Y5GJuY3YtWzCUoOwsv+WxlrgXaIDw=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "fec1428673f6afe89264b3807344ae8b269d125a503855202687db5a7128579f",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:fb199ef924705393f02702b1749039b412be777f3fc01de61be10693223d6b19",
+          "value": "7nhNHNSaakN6vjIWPsq21gcniaKTh3iUiBC9TCoKGhLJ1rw2z31wEIvdLFL2Ch21jNmLpKzbdyPGkLsfIEY5BA=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "555f469c22188e90015bdd85b889678d459f86bdf8f7bd34971b10b9b3858609",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:71857d1d2d3d3e24aa926a4c677ba6ef9ffd01c7cadd1031195ba56cfeb9eb75",
+          "value": "ss/yfW7l3WJyHNIUMOzsAZ+E+6330KYr8BSgJWDVRg5Si+dapS5Jixd1SNbuxggn4lgwb8lbawhM3FIWoWsHDg=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "2c9b9a42d57adffd50e6eb1da543de93ad97d36d976d2a2b9735e7142f3fb859",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:aab061da791286a3b2bcf30191d072b1e04d4f8eb5540f00a4bd37ca16efefc8",
+          "value": "3vO9J8P8Q6Cah669yUt2PAPiXMlVTMU4etIRYTiErvBCXrFoivcpwkdI3gctLWI6jgqwtZTCpm3Lxr+/aVxtDw=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "2df04125f0015afb47ce853aef8772094ff9498c14cb1b9e12973c2927da0fa6",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:2d3bb9ef976d407955e4188df05c25f511cd1fe3c85fe70fc221c4d8f8e66261",
+          "value": "lmJ6QPaVEdTtAOGLmhosMFD9cGs9g1UfNjfpFqJeuEteEeBZZYWiASzzpdnImueRaf6wIv5qygvVBAZOvpSjCQ=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "challenge": {
+          "bond": "100",
+          "on_silence": "reject"
+        },
+        "consequences": [
+          {
+            "lifetime_seconds": 86400,
+            "payload_step": "check",
+            "schema": "demo.decision/1",
+            "socket": "approve"
+          }
+        ],
+        "inputs": [
+          {
+            "kind": "record",
+            "name": "application",
+            "private": false,
+            "provenance": null,
+            "schema": "demo.application/1"
+          },
+          {
+            "kind": "record",
+            "name": "rules",
+            "private": false,
+            "provenance": null,
+            "schema": "demo.rules/1"
+          }
+        ],
+        "limits": {
+          "e3_max_age_seconds": 604800,
+          "max_fuel": 10000000,
+          "max_input_bytes": 65536
+        },
+        "maintainer": "ed25519:a3c761e56d55f45e06a31c3c7e32f79cfba417d3e2e2397767ef5a453f35ffe7",
+        "name": "approval",
+        "outcome_step": "check",
+        "schema": "rito.procedure/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:a3c761e56d55f45e06a31c3c7e32f79cfba417d3e2e2397767ef5a453f35ffe7",
+          "value": "QrQc1Ib4qidIC73e172zNkv2QslUpmuokQ6BOkhFMV6BZZ0lNUaK0kZza3aefmnEgpfQ3i6M8tooicKmqp76Ag=="
+        },
+        "steps": [
+          {
+            "adjudicator": {
+              "committee": {
+                "keys": [
+                  "ed25519:0ae90e360e0ade84eaf8937fefe729d2d81e21c707f80c55001495421c3dac78",
+                  "ed25519:f7b7676c94df7e8fd9998e38f9fff04d8588b00d1801764e3f1877a3feae4477",
+                  "ed25519:0a29bdf95ea7825092c530451b29f99f6365f264488a81eee93ef72f2d0b6957"
+                ],
+                "threshold": 2
+              },
+              "route": "committee"
+            },
+            "class": "E2",
+            "hardening": [
+              "H1"
+            ],
+            "id": "check",
+            "inputs": [
+              "application",
+              "rules"
+            ],
+            "output": "demo.decision/1",
+            "private_output": false,
+            "program": {
+              "artifact": "1142dc4fbf8a1876adeee539225984cc85d8947794ab4c19d59a2dece2158733",
+              "executors": null,
+              "reexecutors": null,
+              "runtime": "wasm-det/1",
+              "source": null
+            },
+            "public_layout": null
+          }
+        ],
+        "supersedes": null,
+        "timing": {
+          "adjudication_seconds": 600,
+          "max_challenges": 2,
+          "max_rounds": 3,
+          "step_seconds": 600,
+          "window_seconds": 3600
+        },
+        "version": 1
+      },
+      "time": "2026-01-11T00:00:01Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "deployment": {
+          "chain": "local:rejected",
+          "package": "local"
+        },
+        "inputs": [
+          {
+            "commitment": "sha256:dfc73796e5a5c8aa21ac2cf811e8ec1517fbba07ba9893863b8d72d5824b3756",
+            "name": "application",
+            "provenance": null,
+            "value": {
+              "amount": "99000",
+              "fields": {
+                "cnpj": "12345678000190",
+                "name": "ACME Ltda",
+                "purpose": "schools"
+              },
+              "schema": "demo.application/1"
+            }
+          },
+          {
+            "commitment": "sha256:fc9f651ba71c9a9efc2d58e9250923477acaf9fc5c8b9fbe7d4b35dc5380538b",
+            "name": "rules",
+            "provenance": null,
+            "value": {
+              "max_amount": "100000",
+              "required_fields": [
+                "name",
+                "cnpj",
+                "purpose"
+              ],
+              "schema": "demo.rules/1"
+            }
+          }
+        ],
+        "nonce": "0303030303030303030303030303030303030303030303030303030303030303",
+        "procedure": "sha256:4187afe21b2709601b6a4504ebde5b545f4e9e685c46eba8b6ed37654eac0435",
+        "schema": "rito.case/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:2d3bb9ef976d407955e4188df05c25f511cd1fe3c85fe70fc221c4d8f8e66261",
+            "value": "fVvFEdxDQRkf/Yv72on/0i7HcrK5ki+T4onw3XUWoFTU8ZEcdea625R2t98DoD6lxdsYe4Q86MYGHLI7d4I+CQ=="
+          }
+        ]
+      },
+      "time": "2026-01-11T00:00:10Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "evidence": {
+          "fuel_used": 57760
+        },
+        "executor": "ed25519:2b61f0ec7a2b23523274ba3f5b0a4a9e66f75a1165e11ced25862d8a1692761d",
+        "output": {
+          "approved": true,
+          "failed": []
+        },
+        "schema": "rito.step-result/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:2b61f0ec7a2b23523274ba3f5b0a4a9e66f75a1165e11ced25862d8a1692761d",
+          "value": "dq4DISC2dx8hswLqOIsYlIQxzV7OX8YbyNly7Xfas5fK8JQI3ImDONIzJMVP58gqMBX1JFUG02PkEMpCDzAFAw=="
+        },
+        "statement": {
+          "case": "sha256:bec0a3f9aedc399b54addf55ea5401d26fbe3ae9c307ea37dbf4b91889732117",
+          "deployment": "sha256:c415d6bd768b0faca6b132467864060e54cb085d19971356d12c01b8948d19a7",
+          "inputs_root": "sha256:96951c10af8e6fec1875295ea393ca53d6e255ac174a7ba744c6a42ff8e5dd14",
+          "output": "sha256:f3202c09f22a95f3b1811eb5991a4a178bfb04910094bbd6029d3b89d42cf92d",
+          "procedure": "sha256:4187afe21b2709601b6a4504ebde5b545f4e9e685c46eba8b6ed37654eac0435",
+          "round": 1,
+          "step": "check"
+        },
+        "status": "ok",
+        "trace_root": null
+      },
+      "time": "2026-01-11T00:00:20Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "accepted_result": "sha256:4e67739f6fd062809b5c883ea39bce54623516fe099dd35aa213531327ea17f8",
+        "case": "sha256:bec0a3f9aedc399b54addf55ea5401d26fbe3ae9c307ea37dbf4b91889732117",
+        "challenger": "ed25519:b6fc96191abd27af2a51ed32e9ccd9cca8e991d5969b9b42fedb39b9abcccde4",
+        "claimed_output": "sha256:14e309c21b8d1452acd0a35c1cdf92ab96b61b9193226913397b35655441bf16",
+        "evidence": {
+          "fuel_used": 5,
+          "output": {
+            "approved": false,
+            "failed": [
+              "amount"
+            ]
+          }
+        },
+        "round": 1,
+        "schema": "rito.challenge/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:b6fc96191abd27af2a51ed32e9ccd9cca8e991d5969b9b42fedb39b9abcccde4",
+          "value": "cXo4JaS/Ma7Kv2/WJF2g4tup0AL6Ui25EK9WBd4FOuZrJzwFgY0etvndI1pinrS9pfB+kZWzWkGa0z2/baPYBQ=="
+        },
+        "step": "check"
+      },
+      "time": "2026-01-11T00:16:40Z"
+    },
+    {
+      "note": "rejected: bond forfeited, window resumes; it now ends at +3620+100",
+      "origin": "submitted",
+      "record": {
+        "challenge": "sha256:1a30dd8160560cdb5efe09b9c3bf50c0e6c3c91d5f73edf45fb0be7e6b196df9",
+        "correct_output": "sha256:f3202c09f22a95f3b1811eb5991a4a178bfb04910094bbd6029d3b89d42cf92d",
+        "decision": "rejected",
+        "evidence": {
+          "votes": [
+            {
+              "decision": "sha256:f3202c09f22a95f3b1811eb5991a4a178bfb04910094bbd6029d3b89d42cf92d",
+              "member": "ed25519:0ae90e360e0ade84eaf8937fefe729d2d81e21c707f80c55001495421c3dac78",
+              "sig": "JMOh+dVoYr9nu/3d7bZeT4kxJmiKPyFa5xcC+V2F863feaIWl6sJANRaeuQy+yBJQ5hRfVztEmxbN8hyYeHWDg=="
+            },
+            {
+              "decision": "sha256:f3202c09f22a95f3b1811eb5991a4a178bfb04910094bbd6029d3b89d42cf92d",
+              "member": "ed25519:f7b7676c94df7e8fd9998e38f9fff04d8588b00d1801764e3f1877a3feae4477",
+              "sig": "5pEVxhLjFcvbrpMCZiLHLQaFgPKXMHf7mQ1dsIURL5m5HZlbFJZGtFcFgQTngzGb4jGQP9xqsO7RP+P/vd85BQ=="
+            }
+          ]
+        },
+        "output": null,
+        "schema": "rito.adjudication/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:b6fc96191abd27af2a51ed32e9ccd9cca8e991d5969b9b42fedb39b9abcccde4",
+          "value": "FAq4mlxQDhj1Qj0J7SdYcx/K8bckZ1X3hrbapuvYbOUPHWNBENt0Xq/ykVwNBlUcbt+sIguNpUCOGF/SS43UCg=="
+        }
+      },
+      "time": "2026-01-11T00:18:20Z"
+    },
+    {
+      "note": "silence at +2600 rejects; window extends by another 600",
+      "origin": "submitted",
+      "record": {
+        "accepted_result": "sha256:4e67739f6fd062809b5c883ea39bce54623516fe099dd35aa213531327ea17f8",
+        "case": "sha256:bec0a3f9aedc399b54addf55ea5401d26fbe3ae9c307ea37dbf4b91889732117",
+        "challenger": "ed25519:b6fc96191abd27af2a51ed32e9ccd9cca8e991d5969b9b42fedb39b9abcccde4",
+        "claimed_output": "sha256:d453413d763b42e1ed8091cb53ae3fcc5d6cc640aa2ecdcc350b32fa6ee4d4a6",
+        "evidence": {
+          "fuel_used": 5,
+          "output": {
+            "approved": false,
+            "failed": [
+              "field:name"
+            ]
+          }
+        },
+        "round": 1,
+        "schema": "rito.challenge/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:b6fc96191abd27af2a51ed32e9ccd9cca8e991d5969b9b42fedb39b9abcccde4",
+          "value": "0w/nURZ1dITXr8wX/9yd7hXj3KyLeHAB4dtf+tmoXH7QklpceRxudx8tmeFtAB7+5Mm7kFQgn+ktBxDIN9XSAw=="
+        },
+        "step": "check"
+      },
+      "time": "2026-01-11T00:33:20Z"
+    },
+    {
+      "note": "refused: max_challenges (2) reached in this round",
+      "origin": "submitted",
+      "record": {
+        "accepted_result": "sha256:4e67739f6fd062809b5c883ea39bce54623516fe099dd35aa213531327ea17f8",
+        "case": "sha256:bec0a3f9aedc399b54addf55ea5401d26fbe3ae9c307ea37dbf4b91889732117",
+        "challenger": "ed25519:b6fc96191abd27af2a51ed32e9ccd9cca8e991d5969b9b42fedb39b9abcccde4",
+        "claimed_output": "sha256:14e309c21b8d1452acd0a35c1cdf92ab96b61b9193226913397b35655441bf16",
+        "evidence": {
+          "fuel_used": 5,
+          "output": {
+            "approved": false,
+            "failed": [
+              "amount"
+            ]
+          }
+        },
+        "round": 1,
+        "schema": "rito.challenge/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:b6fc96191abd27af2a51ed32e9ccd9cca8e991d5969b9b42fedb39b9abcccde4",
+          "value": "cXo4JaS/Ma7Kv2/WJF2g4tup0AL6Ui25EK9WBd4FOuZrJzwFgY0etvndI1pinrS9pfB+kZWzWkGa0z2/baPYBQ=="
+        },
+        "step": "check"
+      },
+      "time": "2026-01-11T00:50:00Z"
+    },
+    {
+      "note": "refused: not final yet (window ends at +3620+700 = +4320)",
+      "origin": "submitted",
+      "record": {
+        "case": "sha256:bec0a3f9aedc399b54addf55ea5401d26fbe3ae9c307ea37dbf4b91889732117",
+        "consumer": "ed25519:1faafa4917e1772df20a66aedc542ae87a9028a6ae78460fa7b0e61229dc9cf3",
+        "schema": "rito.consume/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:1faafa4917e1772df20a66aedc542ae87a9028a6ae78460fa7b0e61229dc9cf3",
+          "value": "D8rkE1HU8x3Og5rBI1wicVqeWhSqKlYY+z/XZEAgh9wpMS7lP1Qqg+M9BT8U2zYrpc651MfnQNcfLLK6fYvbBg=="
+        },
+        "socket": "approve"
+      },
+      "time": "2026-01-11T01:11:40Z"
+    },
+    {
+      "note": "final at +4320",
+      "origin": "submitted",
+      "record": {
+        "case": "sha256:bec0a3f9aedc399b54addf55ea5401d26fbe3ae9c307ea37dbf4b91889732117",
+        "consumer": "ed25519:1faafa4917e1772df20a66aedc542ae87a9028a6ae78460fa7b0e61229dc9cf3",
+        "schema": "rito.consume/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:1faafa4917e1772df20a66aedc542ae87a9028a6ae78460fa7b0e61229dc9cf3",
+          "value": "D8rkE1HU8x3Og5rBI1wicVqeWhSqKlYY+z/XZEAgh9wpMS7lP1Qqg+M9BT8U2zYrpc651MfnQNcfLLK6fYvbBg=="
+        },
+        "socket": "approve"
+      },
+      "time": "2026-01-11T01:12:01Z"
+    }
+  ],
+  "expect": {
+    "cases": {
+      "case": {
+        "bonds": [
+          {
+            "at": "2026-01-11T00:16:40Z",
+            "challenge": "sha256:1a30dd8160560cdb5efe09b9c3bf50c0e6c3c91d5f73edf45fb0be7e6b196df9",
+            "event": "locked"
+          },
+          {
+            "at": "2026-01-11T00:18:20Z",
+            "challenge": "sha256:1a30dd8160560cdb5efe09b9c3bf50c0e6c3c91d5f73edf45fb0be7e6b196df9",
+            "event": "forfeited"
+          },
+          {
+            "at": "2026-01-11T00:33:20Z",
+            "challenge": "sha256:79bf2a9d6211b06546efa5e57596675901b002a8f72a533c3ebc62b551261512",
+            "event": "locked"
+          },
+          {
+            "at": "2026-01-11T00:43:20Z",
+            "challenge": "sha256:79bf2a9d6211b06546efa5e57596675901b002a8f72a533c3ebc62b551261512",
+            "event": "forfeited"
+          }
+        ],
+        "consequences": {
+          "approve": {
+            "case": "sha256:bec0a3f9aedc399b54addf55ea5401d26fbe3ae9c307ea37dbf4b91889732117",
+            "deployment": "sha256:c415d6bd768b0faca6b132467864060e54cb085d19971356d12c01b8948d19a7",
+            "expires_at": "2026-01-12T01:12:00Z",
+            "payload": {
+              "approved": true,
+              "failed": []
+            },
+            "schema": "rito.consequence/1",
+            "socket": "approve"
+          }
+        },
+        "consumed": [
+          "approve"
+        ],
+        "finality": {
+          "case": "sha256:bec0a3f9aedc399b54addf55ea5401d26fbe3ae9c307ea37dbf4b91889732117",
+          "deployment": "sha256:c415d6bd768b0faca6b132467864060e54cb085d19971356d12c01b8948d19a7",
+          "final_at": "2026-01-11T01:12:00Z",
+          "outcome": "sha256:f3202c09f22a95f3b1811eb5991a4a178bfb04910094bbd6029d3b89d42cf92d",
+          "round": 1,
+          "schema": "rito.finality/1",
+          "status": "ok"
+        },
+        "id": "sha256:bec0a3f9aedc399b54addf55ea5401d26fbe3ae9c307ea37dbf4b91889732117",
+        "outcome": "sha256:f3202c09f22a95f3b1811eb5991a4a178bfb04910094bbd6029d3b89d42cf92d",
+        "round": 1,
+        "state": "final"
+      }
+    },
+    "entries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+    ],
+    "query_time": "2026-01-18T01:12:01Z",
+    "roles": []
+  },
+  "nitro_test_root": false
+}

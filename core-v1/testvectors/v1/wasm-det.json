@@ -1,0 +1,420 @@
+{
+  "calls": [
+    {
+      "args": [],
+      "expect": {
+        "fuel_used": "4",
+        "result": [
+          "3"
+        ]
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBQFgAAF/AwIBAAcFAQFmAAAKCQEHAEEBQQJqCw==",
+      "name": "add"
+    },
+    {
+      "args": [],
+      "expect": {
+        "fuel_used": "3",
+        "result": {
+          "trap": "out-of-fuel"
+        }
+      },
+      "export": "f",
+      "fuel": "3",
+      "module_b64": "AGFzbQEAAAABBQFgAAF/AwIBAAcFAQFmAAAKCQEHAEEBQQJqCw==",
+      "name": "add-out-of-fuel"
+    },
+    {
+      "args": [
+        "10"
+      ],
+      "expect": {
+        "fuel_used": "127",
+        "result": [
+          "55"
+        ]
+      },
+      "export": "f",
+      "fuel": "10000",
+      "module_b64": "AGFzbQEAAAABBgFgAX8BfwMCAQAHBQEBZgAACiMBIQEBfwJAA0AgAEUNASABIABqIQEgAEEBayEADAALCyABCw==",
+      "name": "loop-sum"
+    },
+    {
+      "args": [
+        "1"
+      ],
+      "expect": {
+        "fuel_used": "5",
+        "result": [
+          "10"
+        ]
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBgFgAX8BfwMCAQAHBQEBZgAACg4BDAAgAAR/QQoFQRQLCw==",
+      "name": "if-then"
+    },
+    {
+      "args": [
+        "0"
+      ],
+      "expect": {
+        "fuel_used": "5",
+        "result": [
+          "20"
+        ]
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBgFgAX8BfwMCAQAHBQEBZgAACg4BDAAgAAR/QQoFQRQLCw==",
+      "name": "if-else"
+    },
+    {
+      "args": [
+        "1"
+      ],
+      "expect": {
+        "fuel_used": "7",
+        "result": [
+          "200"
+        ]
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBgFgAX8BfwMCAQAHBQEBZgAACh8BHQACQAJAAkAgAA4CAAECC0HkAA8LQcgBDwtBrAIL",
+      "name": "br-table"
+    },
+    {
+      "args": [
+        "1",
+        "0"
+      ],
+      "expect": {
+        "fuel_used": "3",
+        "result": {
+          "trap": "divide-by-zero"
+        }
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBwFgAn9/AX8DAgEABwUBAWYAAAoJAQcAIAAgAW0L",
+      "name": "div-zero"
+    },
+    {
+      "args": [
+        "2147483648",
+        "4294967295"
+      ],
+      "expect": {
+        "fuel_used": "3",
+        "result": {
+          "trap": "integer-overflow"
+        }
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBwFgAn9/AX8DAgEABwUBAWYAAAoJAQcAIAAgAW0L",
+      "name": "div-overflow"
+    },
+    {
+      "args": [
+        "4294967289",
+        "2"
+      ],
+      "expect": {
+        "fuel_used": "4",
+        "result": [
+          "4294967295"
+        ]
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBwFgAn9/AX8DAgEABwUBAWYAAAoJAQcAIAAgAW8L",
+      "name": "rem-s"
+    },
+    {
+      "args": [],
+      "expect": {
+        "fuel_used": "2",
+        "result": {
+          "trap": "memory-out-of-bounds"
+        }
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBQFgAAF/AwIBAAUDAQABBwUBAWYAAAoLAQkAQf//AygCAAs=",
+      "name": "oob"
+    },
+    {
+      "args": [
+        "1"
+      ],
+      "expect": {
+        "fuel_used": "4",
+        "result": [
+          "1"
+        ]
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBgFgAX8BfwMCAQAFBAEBAQIHBQEBZgAACggBBgAgAEAACw==",
+      "name": "grow-ok"
+    },
+    {
+      "args": [
+        "5"
+      ],
+      "expect": {
+        "fuel_used": "3",
+        "result": [
+          "4294967295"
+        ]
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBgFgAX8BfwMCAQAFBAEBAQIHBQEBZgAACggBBgAgAEAACw==",
+      "name": "grow-fail"
+    },
+    {
+      "args": [
+        "130"
+      ],
+      "expect": {
+        "fuel_used": "8",
+        "result": []
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBQFgAX8AAwIBAAUDAQABBwUBAWYAAAoNAQsAQQBBByAA/AsACw==",
+      "name": "fill"
+    },
+    {
+      "args": [
+        "64"
+      ],
+      "expect": {
+        "fuel_used": "6",
+        "result": []
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBQFgAX8AAwIBAAUDAQABBwUBAWYAAAoPAQ0AQeQAQQAgAPwKAAAL",
+      "name": "copy"
+    },
+    {
+      "args": [
+        "1"
+      ],
+      "expect": {
+        "fuel_used": "2048",
+        "result": {
+          "trap": "call-stack-exhausted"
+        }
+      },
+      "export": "f",
+      "fuel": "9223372036854775807",
+      "module_b64": "AGFzbQEAAAABBgFgAX8BfwMDAgAABwUBAWYAAAoPAgYAIAAQAQsGACAAEAEL",
+      "name": "recursion"
+    },
+    {
+      "args": [],
+      "expect": {
+        "fuel_used": "1",
+        "result": {
+          "trap": "unreachable"
+        }
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBAFgAAADAgEABwUBAWYAAAoFAQMAAAs=",
+      "name": "unreachable"
+    },
+    {
+      "args": [
+        "9223372036854775809"
+      ],
+      "expect": {
+        "fuel_used": "8",
+        "result": [
+          "17293822569102704664"
+        ]
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBgFgAX4BfgMCAQAHBQEBZgAAChABDgAgAELEAIkgAEIDh4UL",
+      "name": "rotl-shifts"
+    },
+    {
+      "args": [
+        "128"
+      ],
+      "expect": {
+        "fuel_used": "4",
+        "result": [
+          "18446744073709551488"
+        ]
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBgFgAX8BfgMCAQAHBQEBZgAACggBBgAgAMCsCw==",
+      "name": "sign-ext"
+    },
+    {
+      "args": [
+        "0"
+      ],
+      "expect": {
+        "fuel_used": "5",
+        "result": [
+          "9"
+        ]
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBgFgAX8BfwMCAQAHBQEBZgAACg0BCwBBB0EJIAAcAX8L",
+      "name": "typed-select"
+    },
+    {
+      "args": [],
+      "expect": {
+        "fuel_used": "2",
+        "result": [
+          "4294967295"
+        ]
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBQFgAAF/AwIBAAYGAX8AQX8LBwUBAWYAAAoGAQQAIwAL",
+      "name": "global-i32-negative"
+    },
+    {
+      "args": [],
+      "expect": {
+        "fuel_used": "1",
+        "result": {
+          "trap": "value-stack-exhausted"
+        }
+      },
+      "export": "f",
+      "fuel": "100",
+      "module_b64": "AGFzbQEAAAABBAFgAAADAwIAAAcFAQFmAAEKEQIGAcC4An4LCAHAuAJ+EAALAA8EbmFtZQEIAQAFaW5uZXI=",
+      "name": "value-stack-locals"
+    }
+  ],
+  "programs": [
+    {
+      "artifact": "1142dc4fbf8a1876adeee539225984cc85d8947794ab4c19d59a2dece2158733",
+      "at_1000_fuel": {
+        "fuel_used": "1000",
+        "output": {
+          "failure": "out-of-fuel"
+        }
+      },
+      "file": "guests/artifacts/approval_checklist.wasm",
+      "fuel_used": "50426",
+      "inputs": {
+        "application": {
+          "amount": "150000",
+          "fields": {
+            "cnpj": "12345678000190",
+            "name": "ACME Ltda",
+            "purpose": ""
+          }
+        },
+        "rules": {
+          "max_amount": "100000",
+          "required_fields": [
+            "name",
+            "cnpj",
+            "purpose"
+          ]
+        }
+      },
+      "max_fuel": "10000000",
+      "output": {
+        "approved": false,
+        "failed": [
+          "amount",
+          "field:purpose"
+        ]
+      }
+    },
+    {
+      "artifact": "448db328195e54f442165772bca10ad6a477b3de25946ac8aae110a0b20bd948",
+      "at_1000_fuel": {
+        "fuel_used": "1000",
+        "output": {
+          "failure": "out-of-fuel"
+        }
+      },
+      "file": "guests/artifacts/milestone_payout.wasm",
+      "fuel_used": "73037",
+      "inputs": {
+        "contract": {
+          "milestones": [
+            {
+              "id": "design",
+              "share_bp": 2500
+            },
+            {
+              "id": "build",
+              "share_bp": 5000
+            },
+            {
+              "id": "handover",
+              "share_bp": 2500
+            }
+          ],
+          "total": "1000000000000000000001"
+        },
+        "delivery": {
+          "completed": [
+            "build",
+            "design"
+          ]
+        }
+      },
+      "max_fuel": "10000000",
+      "output": {
+        "completed": [
+          "build",
+          "design"
+        ],
+        "payout": "750000000000000000000",
+        "refund": "250000000000000000001"
+      }
+    }
+  ],
+  "refused": [
+    {
+      "module_b64": "AGFzbQEAAAABBQFgAAF9AwIBAAoJAQcAQwAAgD8L",
+      "name": "float"
+    },
+    {
+      "module_b64": "AGFzbQEAAAABBAFgAAACCQEDZW52AXgAAA==",
+      "name": "import"
+    },
+    {
+      "module_b64": "AGFzbQEAAAABBAFgAAADAgEACAEACgQBAgAL",
+      "name": "start"
+    },
+    {
+      "module_b64": "AGFzbQEAAAABBQFgAAF7AwIBAAoWARQA/QwAAAAAAAAAAAAAAAAAAAAACw==",
+      "name": "simd"
+    },
+    {
+      "module_b64": "AGFzbQEAAAABBQFgAW8AAwIBAAoEAQIACw==",
+      "name": "externref-param"
+    },
+    {
+      "module_b64": "AGFzbQEAAAABBAFgAAADAgEACgYBBAEBcAs=",
+      "name": "funcref-local"
+    },
+    {
+      "module_b64": "AGFzbQEAAAABBAFgAAADAgEABAQBcAABCQcBAEEBCwEACgQBAgAL",
+      "name": "element-out-of-table"
+    }
+  ]
+}

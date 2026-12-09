@@ -1,0 +1,10 @@
+[package]
+name = "rito_core"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
+envelope_anchor = { git = "https://github.com/dover-labs/envelope.git", subdir = "move/envelope_anchor", rev = "v1.0.0-rc1" }
+
+[addresses]
+rito_core = "0x0"
