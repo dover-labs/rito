@@ -1,0 +1,449 @@
+{
+  "about": "E3 with a synthetic AWS Nitro document (test root): the enclave key must sign the Rito statement.",
+  "artifacts": [],
+  "deployment": {
+    "chain": "local:e3",
+    "package": "local"
+  },
+  "entries": [
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "2bc2800b3316e009209ffd757dab19ccf0ae84bc7ae90654e1e81712d270f653",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:b6fc96191abd27af2a51ed32e9ccd9cca8e991d5969b9b42fedb39b9abcccde4",
+          "value": "qUOAKJqaWWQr+LxtqniOFJjMfXss4+RVnlXo1oGCwtLI3lqY0336iCCCPGL36DPW2aB9BMZ0KTXi96iBtSbvDg=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "54b0d81d0fa7d00e4a7d600dfaba6f2b22035b22fe335e17edf5f9aa5bb05074",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:1faafa4917e1772df20a66aedc542ae87a9028a6ae78460fa7b0e61229dc9cf3",
+          "value": "2Eg4/9anFlOE2+9pvvu/ddZLsg43JL9kuE240Yb2w1QMnCLYnhEksnbsk+60JZfHq+KDmAXoUEn+L/eicolUBw=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "a15f3f3ef6ca069be68e88c7ac13423754f1fb95c9076b3ec424cc94a9ffcef1",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:39884b4fb0b64144d2e4081fbb0884cd1a52c062446cdefd2407184fd3e61dce",
+          "value": "iKOmK+wlr98QCPv87DMzY7RDFEAHDgLX/inFon+uCNjxJ8haYThHTsqm+d3EU8OPLpzLqMR6Nhudeq0vdt5sDQ=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "a7f6dfaf8f38b89ba8ce649b594f91e4d01fdc57f9c9493df43b5e50a9987367",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:2b61f0ec7a2b23523274ba3f5b0a4a9e66f75a1165e11ced25862d8a1692761d",
+          "value": "9tcmSUMOQFPXL8rhFpqlUquptDxtOJ5kJGBr7VKZBWVRzMg88myRA10xW2FqHjp+15o6SZ+RJ1odfoFsEc3VBw=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "b2a942ff4c98718bed76e255987f6d59b1a72d3b2cd2510003e6170ac63a9ffb",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:805afc760d1b35019da554257cf3fed2bb92c944ada3d5017039569e27f311b2",
+          "value": "spLfp/gEmkHrat5GoIdQrvwdVDFpTo1JeN1/W7xTTtAOvFK1AxqdUSfIwdvqHBYcC90VUeDj174g1J9tcFr9Ag=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "d62f016a1efd1e4fdf793eb42cd84471e1ba9f0cf04d1287b5cc71f616287cb8",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:0ae90e360e0ade84eaf8937fefe729d2d81e21c707f80c55001495421c3dac78",
+          "value": "m3XDjShL5/nJy9zck6FclraxzaWZA/Sgq6beKf1Gz22moC8yDjl64THNvza3XQLFvqfxN0XgxnxEpzemg5mvBg=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "34b4d9043156cb6dcf0beb0a2949b7559c940d2bcb6dbe8c53a9b30278e3a746",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:f7b7676c94df7e8fd9998e38f9fff04d8588b00d1801764e3f1877a3feae4477",
+          "value": "27Ish5C4UD7vM1lwyIjboDsc8WVb7rNB0l0OgeAotFi3XOhiRb22GJZPEW6SmXp1EO3PBthDlotcdvTGyzzeAA=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "12a41592c8b7c17d4059e7b29b61e8ff96c7415f2f803348f2f017e05b9ea1da",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:0a29bdf95ea7825092c530451b29f99f6365f264488a81eee93ef72f2d0b6957",
+          "value": "QLTAa8wcSNQGTUnSKl2VhkPNs7lW61QasaNA7i3IW3RCHUq8y6bpPTrsmuH5EVlIv+T/CnoHHIncyc8sQnBxBg=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "af06a3e3291714e4f356c19c9b15cd1951ec6e6662aa77be07547f289383341d",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:a3c761e56d55f45e06a31c3c7e32f79cfba417d3e2e2397767ef5a453f35ffe7",
+          "value": "655ja/sywwNVWwFvnOHi6ZJ93jbeI2q7hCUxDU+0zn0azfywBCChMUffLxc4UrvEPUxVoo7tjEy6q9gCc217CA=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "e2fe2a39b7326642827d6d82d497622cd6c297fe78270eaa436b01f086b6f3cb",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:b41fd894f96ec8adca19a85feb4f33462fc2eb7d977fdf0113955a54084d08ba",
+          "value": "JNzZpobSLjGQuOas0DtHFrzcMSx4hZTsR4nWELcWLzNBijwR1DXVZ+ZM52uS0iQ8etPG5gkdLvD2NE+8z9eCCQ=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "5b6489c9c7fd0dcf50545e7c164886ef40491ec06c7f1b123041797e8117535e",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:c0742a797bd5374378f26a371f35e61b32c0d0cc8fc9b76f5c3ee1949a61555a",
+          "value": "/kFqbBql10LDT6dzESDZ73A0UtLjYZDXF+NfJ3Hjdkpgr23apSEMiPOL3Y5GJuY3YtWzCUoOwsv+WxlrgXaIDw=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "fec1428673f6afe89264b3807344ae8b269d125a503855202687db5a7128579f",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:fb199ef924705393f02702b1749039b412be777f3fc01de61be10693223d6b19",
+          "value": "7nhNHNSaakN6vjIWPsq21gcniaKTh3iUiBC9TCoKGhLJ1rw2z31wEIvdLFL2Ch21jNmLpKzbdyPGkLsfIEY5BA=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "555f469c22188e90015bdd85b889678d459f86bdf8f7bd34971b10b9b3858609",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:71857d1d2d3d3e24aa926a4c677ba6ef9ffd01c7cadd1031195ba56cfeb9eb75",
+          "value": "ss/yfW7l3WJyHNIUMOzsAZ+E+6330KYr8BSgJWDVRg5Si+dapS5Jixd1SNbuxggn4lgwb8lbawhM3FIWoWsHDg=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "2c9b9a42d57adffd50e6eb1da543de93ad97d36d976d2a2b9735e7142f3fb859",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:aab061da791286a3b2bcf30191d072b1e04d4f8eb5540f00a4bd37ca16efefc8",
+          "value": "3vO9J8P8Q6Cah669yUt2PAPiXMlVTMU4etIRYTiErvBCXrFoivcpwkdI3gctLWI6jgqwtZTCpm3Lxr+/aVxtDw=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "public_key": "2df04125f0015afb47ce853aef8772094ff9498c14cb1b9e12973c2927da0fa6",
+        "schema": "rito.key/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:2d3bb9ef976d407955e4188df05c25f511cd1fe3c85fe70fc221c4d8f8e66261",
+          "value": "lmJ6QPaVEdTtAOGLmhosMFD9cGs9g1UfNjfpFqJeuEteEeBZZYWiASzzpdnImueRaf6wIv5qygvVBAZOvpSjCQ=="
+        }
+      },
+      "time": "2026-01-11T00:00:00Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "challenge": {
+          "bond": null,
+          "on_silence": "reject"
+        },
+        "consequences": [],
+        "inputs": [
+          {
+            "kind": "record",
+            "name": "claim",
+            "private": false,
+            "provenance": null,
+            "schema": "demo.claim/1"
+          }
+        ],
+        "limits": {
+          "e3_max_age_seconds": 604800,
+          "max_fuel": 10000000,
+          "max_input_bytes": 65536
+        },
+        "maintainer": "ed25519:a3c761e56d55f45e06a31c3c7e32f79cfba417d3e2e2397767ef5a453f35ffe7",
+        "name": "attested-check",
+        "outcome_step": "run",
+        "schema": "rito.procedure/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:a3c761e56d55f45e06a31c3c7e32f79cfba417d3e2e2397767ef5a453f35ffe7",
+          "value": "ZqSn9DBXTMqFySJ2ayyVFAsUCDD3ZbXTxll4rcB8AxUQ3CgkFTqLW2tVALiHlyfwEZ6Bqt4Res+9a2tIfJXnBg=="
+        },
+        "steps": [
+          {
+            "adjudicator": null,
+            "class": "E3",
+            "hardening": [],
+            "id": "run",
+            "inputs": [
+              "claim"
+            ],
+            "output": "demo.result/1",
+            "private_output": false,
+            "program": {
+              "artifact": "abababababababababababababababababababababababababababababababab",
+              "attestation": "aws-nitro/1",
+              "measurements": [
+                "nitro:sha384:f9ef9e90faeaa081ecc89e9b42d9ae3cd66e614dbd6e291c26dcab57cf843f0da7aa6825174426a0ac5dfa566b718691:82a2cfa214294146a721ad48b3e7de920129c3aa41d5d022d443ada80b8593a9f8192a489bcf07eb820eb497698dbc15:ca31eca09bb3daca85dcd224ccd52dfe172e8a194337dd3b1cdb256a459c2e27038a6945ac39de66cad1b214153efaff"
+              ]
+            },
+            "public_layout": null
+          }
+        ],
+        "supersedes": null,
+        "timing": {
+          "adjudication_seconds": 0,
+          "max_challenges": 1,
+          "max_rounds": 1,
+          "step_seconds": 600,
+          "window_seconds": 60
+        },
+        "version": 1
+      },
+      "time": "2026-01-11T00:00:01Z"
+    },
+    {
+      "note": null,
+      "origin": "submitted",
+      "record": {
+        "deployment": {
+          "chain": "local:e3",
+          "package": "local"
+        },
+        "inputs": [
+          {
+            "commitment": "sha256:c76451c2d2b811d670fe7c23c1e476fa2c1425afb47e99c610f9040beb1bfb90",
+            "name": "claim",
+            "provenance": null,
+            "value": {
+              "schema": "demo.claim/1",
+              "y": "4"
+            }
+          }
+        ],
+        "nonce": "0909090909090909090909090909090909090909090909090909090909090909",
+        "procedure": "sha256:06ec6922059490e5cfeec7cf1e799494b71d865022e08f2509843045379002d5",
+        "schema": "rito.case/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:2d3bb9ef976d407955e4188df05c25f511cd1fe3c85fe70fc221c4d8f8e66261",
+            "value": "9sy14e4KYHbMPiKwn5X1ze1vXugUI5waXHztYoSZyXC0+uefzOwx7BFVPGI3IRXExnIDF8moTktNb0L8DmhtDQ=="
+          }
+        ]
+      },
+      "time": "2026-01-11T00:00:10Z"
+    },
+    {
+      "note": "enclave signed another statement: refused",
+      "origin": "submitted",
+      "record": {
+        "evidence": {
+          "entries": [
+            {
+              "attestation": {
+                "binding": "enclave-key",
+                "enclave_sig": "pynP+jXypCobArmevcOpp7IyBTzsBqjFS5pIV7jkSboohRzinZ95BIMzy2XCptX2n4IHPhJNRcJAXFwSlGuMDg==",
+                "evidence": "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",
+                "schema": "envelope.attestation/1",
+                "subject": "sha256:4858402e61c2fa4414cf888c8676109722cd308fd766b299cf0a006e2bd747b1",
+                "type": "aws-nitro/1"
+              },
+              "enclave_sig": "hmzyx8KXv3Hd+3Hlpi30xdAEbvdX4EeA2c051ORYlDI4z4nD0dJdCSQWRZhwsy853BVqE7n1GJIHykTlL9qRAw=="
+            }
+          ]
+        },
+        "executor": "ed25519:2b61f0ec7a2b23523274ba3f5b0a4a9e66f75a1165e11ced25862d8a1692761d",
+        "output": {
+          "ok": true
+        },
+        "schema": "rito.step-result/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:2b61f0ec7a2b23523274ba3f5b0a4a9e66f75a1165e11ced25862d8a1692761d",
+          "value": "FyDKWud2BqiiY4Q8akqSR0LiV+iX5TbLDqac4n8iMAT9VXVUTSghuFdY2F/8zBmAYhRa5cmhTt+BROdpLQt9Ag=="
+        },
+        "statement": {
+          "case": "sha256:2e5ef8487601c0c12708997e70cc6f119ce1ab71251f568820a273cc649e163e",
+          "deployment": "sha256:05a519d11e5aa8c6e3dd7ff790201ba7eff5bcc57cdec195c3ef7f09a05b6b68",
+          "inputs_root": "sha256:4eb554c4303a9e4ca5e90c120cf65dcb6d7741f94629287cf9e8bed9829cc793",
+          "output": "sha256:1434b388a3ba194cb1881dcfc66a5d69b974e1b239906c67002e714f17a04d55",
+          "procedure": "sha256:06ec6922059490e5cfeec7cf1e799494b71d865022e08f2509843045379002d5",
+          "round": 1,
+          "step": "run"
+        },
+        "status": "ok",
+        "trace_root": null
+      },
+      "time": "2026-01-11T00:00:20Z"
+    },
+    {
+      "note": "accepted under the Nitro test root; final 60 s later",
+      "origin": "submitted",
+      "record": {
+        "evidence": {
+          "entries": [
+            {
+              "attestation": {
+                "binding": "enclave-key",
+                "enclave_sig": "pynP+jXypCobArmevcOpp7IyBTzsBqjFS5pIV7jkSboohRzinZ95BIMzy2XCptX2n4IHPhJNRcJAXFwSlGuMDg==",
+                "evidence": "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",
+                "schema": "envelope.attestation/1",
+                "subject": "sha256:4858402e61c2fa4414cf888c8676109722cd308fd766b299cf0a006e2bd747b1",
+                "type": "aws-nitro/1"
+              },
+              "enclave_sig": "bu3xoPjjgWe0olIKXmqLgRQ4GAXGVQybXRncGSGiYuJV1C9v2kWqq6/EWUd/1HTlALx7Gg4GrI100J1HWqlZBQ=="
+            }
+          ]
+        },
+        "executor": "ed25519:2b61f0ec7a2b23523274ba3f5b0a4a9e66f75a1165e11ced25862d8a1692761d",
+        "output": {
+          "ok": true
+        },
+        "schema": "rito.step-result/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:2b61f0ec7a2b23523274ba3f5b0a4a9e66f75a1165e11ced25862d8a1692761d",
+          "value": "zOU2GTa156+iiAyMtp8s8I0jFSPoD6IqNi2zi8DuFd74zWyj5oYb64dW80ZUJ50vgbtN5vjiHtOGNhlbJggwBg=="
+        },
+        "statement": {
+          "case": "sha256:2e5ef8487601c0c12708997e70cc6f119ce1ab71251f568820a273cc649e163e",
+          "deployment": "sha256:05a519d11e5aa8c6e3dd7ff790201ba7eff5bcc57cdec195c3ef7f09a05b6b68",
+          "inputs_root": "sha256:4eb554c4303a9e4ca5e90c120cf65dcb6d7741f94629287cf9e8bed9829cc793",
+          "output": "sha256:1434b388a3ba194cb1881dcfc66a5d69b974e1b239906c67002e714f17a04d55",
+          "procedure": "sha256:06ec6922059490e5cfeec7cf1e799494b71d865022e08f2509843045379002d5",
+          "round": 1,
+          "step": "run"
+        },
+        "status": "ok",
+        "trace_root": null
+      },
+      "time": "2026-01-11T00:00:21Z"
+    }
+  ],
+  "expect": {
+    "cases": {
+      "case": {
+        "bonds": [],
+        "consequences": {},
+        "consumed": [],
+        "finality": {
+          "case": "sha256:2e5ef8487601c0c12708997e70cc6f119ce1ab71251f568820a273cc649e163e",
+          "deployment": "sha256:05a519d11e5aa8c6e3dd7ff790201ba7eff5bcc57cdec195c3ef7f09a05b6b68",
+          "final_at": "2026-01-11T00:01:21Z",
+          "outcome": "sha256:1434b388a3ba194cb1881dcfc66a5d69b974e1b239906c67002e714f17a04d55",
+          "round": 1,
+          "schema": "rito.finality/1",
+          "status": "ok"
+        },
+        "id": "sha256:2e5ef8487601c0c12708997e70cc6f119ce1ab71251f568820a273cc649e163e",
+        "outcome": "sha256:1434b388a3ba194cb1881dcfc66a5d69b974e1b239906c67002e714f17a04d55",
+        "round": 1,
+        "state": "final"
+      }
+    },
+    "entries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "query_time": "2026-01-18T00:00:21Z",
+    "roles": []
+  },
+  "nitro_test_root": true
+}

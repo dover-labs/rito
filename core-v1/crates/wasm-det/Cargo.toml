@@ -1,0 +1,12 @@
+[package]
+name = "wasm-det"
+description = "wasm-det/1: deterministic, integer-only WebAssembly with exact per-operator fuel (Rito core spec sec. 5.3)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+wasmparser.workspace = true
+
+[dev-dependencies]
+wat = "1"

@@ -1,0 +1,30 @@
+# Rito Core v1 - Cross-Language Golden Vectors (Rust == ISO C99)
+# Schema (18 tab-separated columns):
+# id	kind	p0	p1	p2	p3	p4	p5	p6	p7	p8	p9	p10	p11	exp_status	exp_a	exp_b	exp_c
+#
+# Kinds:
+#   ADVANCE:     p0=opened p1=step_s p2=win_s p3=adj_s p4=max_r p5=max_c p6=round p7=ws(-1=none) p8=pend_filed(-1=none) p9=uphold_sil p10=outcome_ok p11=now
+#                (has_bond=1, pending_is_outcome_step=1, pending_claimed_ok=0)
+#                exp_status=status_name exp_a=final_at exp_b=next_round exp_c=bond_name
+#   TIMING:      p0=step_s p1=win_s p2=adj_s p3=max_r p4=max_c p5=any_adj (p6..p11=0)
+#                exp_status=VALID|INVALID exp_a=deadline_from_1000(or 0) exp_b=0 exp_c=none
+#   MAJORITY:    p0=size p1=threshold (p2..p11=0)
+#                exp_status=VALID|INVALID exp_a=0 exp_b=0 exp_c=none
+#   CONSEQUENCE: p0=final_at p1=lifetime_s p2=now p3=already_consumed (p4..p11=0)
+#                exp_status=VALID|INVALID exp_a=0 exp_b=0 exp_c=none
+#   JEV_DISPUTE: p0=claimed_disc p1=auth_disc (p2..p11=0)
+#                exp_status=UPHELD_SLASH_CHALLENGER|REVERSED_SLASH_OPERATOR exp_a=0 exp_b=0 exp_c=none
+V01_ADVANCE_FINAL_OK	ADVANCE	1000	60	120	30	2	2	1	1040	-1	0	1	1160	final	1160	1	none
+V02_ADVANCE_WINDOW_OPEN	ADVANCE	1000	60	120	30	2	2	1	1040	-1	0	1	1159	windowed	0	1	none
+V03_ADVANCE_ZERO_WINDOW	ADVANCE	1000	60	0	0	1	1	1	1025	-1	0	1	1025	final	1025	1	none
+V04_ADVANCE_DEADLINE_EXPIRED	ADVANCE	1000	60	120	30	1	1	1	1090	-1	0	1	1210	expired	0	1	none
+V05_ADVANCE_SILENCE_REJECT_EXTENDS	ADVANCE	1000	60	120	30	2	2	1	1040	1100	0	1	1140	windowed	0	1	forfeited
+V06_ADVANCE_SILENCE_REJECT_FINAL	ADVANCE	1000	60	120	30	2	2	1	1040	1100	0	1	1190	final	1190	1	forfeited
+V07_ADVANCE_SILENCE_UPHOLD_NEXT_ROUND	ADVANCE	1000	60	120	30	2	2	1	1040	1100	1	1	1135	windowed	0	2	returned
+V08_ADVANCE_SILENCE_UPHOLD_MAX_ROUNDS	ADVANCE	1000	60	120	30	2	2	2	1040	1100	1	1	1135	expired	0	2	returned
+V09_ADVANCE_STALLED	ADVANCE	1000	60	120	30	2	2	1	-1	-1	0	1	1060	stalled	0	1	none
+V10_TIMING_INVALID_ADJ_ZERO_WIN	TIMING	60	0	30	2	2	1	0	0	0	0	0	0	INVALID	0	0	none
+V11_MAJORITY_REJECT_HALF	MAJORITY	4	2	0	0	0	0	0	0	0	0	0	0	INVALID	0	0	none
+V12_JEV_DISPUTE_REVERSE	JEV_DISPUTE	0	2	0	0	0	0	0	0	0	0	0	0	REVERSED_SLASH_OPERATOR	0	0	none
+V13_CONSEQUENCE_BEFORE_FINALITY	CONSEQUENCE	1160	60	1159	0	0	0	0	0	0	0	0	0	INVALID	0	0	none
+V14_CONSEQUENCE_VALID_AT_FINALITY	CONSEQUENCE	1160	60	1160	0	0	0	0	0	0	0	0	0	VALID	0	0	none

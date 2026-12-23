@@ -1,0 +1,12 @@
+[package]
+name = "approval-checklist"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Reference E2 procedure: an approval decided by a published checklist"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+rito-guest = { path = "../rito-guest" }

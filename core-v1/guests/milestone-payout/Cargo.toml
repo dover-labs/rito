@@ -1,0 +1,12 @@
+[package]
+name = "milestone-payout"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Reference E2 procedure: contract resolution by completed milestones"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+rito-guest = { path = "../rito-guest" }

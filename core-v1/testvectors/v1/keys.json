@@ -1,0 +1,62 @@
+{
+  "challenger": {
+    "key_id": "ed25519:b6fc96191abd27af2a51ed32e9ccd9cca8e991d5969b9b42fedb39b9abcccde4",
+    "public_hex": "2bc2800b3316e009209ffd757dab19ccf0ae84bc7ae90654e1e81712d270f653"
+  },
+  "consumer": {
+    "key_id": "ed25519:1faafa4917e1772df20a66aedc542ae87a9028a6ae78460fa7b0e61229dc9cf3",
+    "public_hex": "54b0d81d0fa7d00e4a7d600dfaba6f2b22035b22fe335e17edf5f9aa5bb05074"
+  },
+  "enclave": {
+    "key_id": "ed25519:39884b4fb0b64144d2e4081fbb0884cd1a52c062446cdefd2407184fd3e61dce",
+    "public_hex": "a15f3f3ef6ca069be68e88c7ac13423754f1fb95c9076b3ec424cc94a9ffcef1"
+  },
+  "executor": {
+    "key_id": "ed25519:2b61f0ec7a2b23523274ba3f5b0a4a9e66f75a1165e11ced25862d8a1692761d",
+    "public_hex": "a7f6dfaf8f38b89ba8ce649b594f91e4d01fdc57f9c9493df43b5e50a9987367"
+  },
+  "intruder": {
+    "key_id": "ed25519:805afc760d1b35019da554257cf3fed2bb92c944ada3d5017039569e27f311b2",
+    "public_hex": "b2a942ff4c98718bed76e255987f6d59b1a72d3b2cd2510003e6170ac63a9ffb"
+  },
+  "judge_a": {
+    "key_id": "ed25519:0ae90e360e0ade84eaf8937fefe729d2d81e21c707f80c55001495421c3dac78",
+    "public_hex": "d62f016a1efd1e4fdf793eb42cd84471e1ba9f0cf04d1287b5cc71f616287cb8"
+  },
+  "judge_b": {
+    "key_id": "ed25519:f7b7676c94df7e8fd9998e38f9fff04d8588b00d1801764e3f1877a3feae4477",
+    "public_hex": "34b4d9043156cb6dcf0beb0a2949b7559c940d2bcb6dbe8c53a9b30278e3a746"
+  },
+  "judge_c": {
+    "key_id": "ed25519:0a29bdf95ea7825092c530451b29f99f6365f264488a81eee93ef72f2d0b6957",
+    "public_hex": "12a41592c8b7c17d4059e7b29b61e8ff96c7415f2f803348f2f017e05b9ea1da"
+  },
+  "maintainer": {
+    "key_id": "ed25519:a3c761e56d55f45e06a31c3c7e32f79cfba417d3e2e2397767ef5a453f35ffe7",
+    "public_hex": "af06a3e3291714e4f356c19c9b15cd1951ec6e6662aa77be07547f289383341d"
+  },
+  "op_1": {
+    "key_id": "ed25519:b41fd894f96ec8adca19a85feb4f33462fc2eb7d977fdf0113955a54084d08ba",
+    "public_hex": "e2fe2a39b7326642827d6d82d497622cd6c297fe78270eaa436b01f086b6f3cb"
+  },
+  "op_2": {
+    "key_id": "ed25519:c0742a797bd5374378f26a371f35e61b32c0d0cc8fc9b76f5c3ee1949a61555a",
+    "public_hex": "5b6489c9c7fd0dcf50545e7c164886ef40491ec06c7f1b123041797e8117535e"
+  },
+  "op_3": {
+    "key_id": "ed25519:fb199ef924705393f02702b1749039b412be777f3fc01de61be10693223d6b19",
+    "public_hex": "fec1428673f6afe89264b3807344ae8b269d125a503855202687db5a7128579f"
+  },
+  "op_4": {
+    "key_id": "ed25519:71857d1d2d3d3e24aa926a4c677ba6ef9ffd01c7cadd1031195ba56cfeb9eb75",
+    "public_hex": "555f469c22188e90015bdd85b889678d459f86bdf8f7bd34971b10b9b3858609"
+  },
+  "op_5": {
+    "key_id": "ed25519:aab061da791286a3b2bcf30191d072b1e04d4f8eb5540f00a4bd37ca16efefc8",
+    "public_hex": "2c9b9a42d57adffd50e6eb1da543de93ad97d36d976d2a2b9735e7142f3fb859"
+  },
+  "party": {
+    "key_id": "ed25519:2d3bb9ef976d407955e4188df05c25f511cd1fe3c85fe70fc221c4d8f8e66261",
+    "public_hex": "2df04125f0015afb47ce853aef8772094ff9498c14cb1b9e12973c2927da0fa6"
+  }
+}

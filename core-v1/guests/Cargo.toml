@@ -1,0 +1,14 @@
+# E2 guest programs for wasm-det/1. Build:
+# cargo build --release --target wasm32-unknown-unknown
+# No external dependencies, so no registry access is needed.
+[workspace]
+resolver = "2"
+members = ["rito-guest", "approval-checklist", "milestone-payout"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+debug = false
+strip = true
