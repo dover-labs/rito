@@ -49,6 +49,10 @@ lean spec/proofs/RitoDisputeWindow.lean
 - Chain bindings verify E0 steps, zkVM proofs, and role queries off chain unless the host provides native verifiers. Bindings whose native Ed25519 primitive does not enforce Envelope strict verification must enforce strict checks or document the divergence.
 - No vectors cover attested adjudication, set-based committee adjudicators, E0, provenance policies, or private outputs.
 
+## Optional Rails
+
+Opt-in agentic, HTTP API, chain dispute-gate, content-addressed storage, and metering adapters live under [`rails/`](rails/README.md). Core Rust, `wasm-det/1`, C99, and Lean 4 verifiers remain offline and zero-dependency.
+
 ## License
 
 Apache-2.0. See `LICENSE` and `NOTICE`.

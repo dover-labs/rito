@@ -1,0 +1,43 @@
+{
+  "RitoDisputeGate": [
+    {
+      "type": "function",
+      "name": "openCase",
+      "stateMutability": "nonpayable",
+      "inputs": [
+        { "name": "caseId", "type": "bytes32" },
+        { "name": "procedureRoot", "type": "bytes32" },
+        { "name": "outcomeDigest", "type": "bytes32" },
+        { "name": "windowDurationMs", "type": "uint64" }
+      ],
+      "outputs": []
+    },
+    {
+      "type": "function",
+      "name": "submitChallenge",
+      "stateMutability": "nonpayable",
+      "inputs": [
+        { "name": "caseId", "type": "bytes32" },
+        { "name": "challengeDigest", "type": "bytes32" }
+      ],
+      "outputs": []
+    },
+    {
+      "type": "function",
+      "name": "finalizeCase",
+      "stateMutability": "nonpayable",
+      "inputs": [{ "name": "caseId", "type": "bytes32" }],
+      "outputs": []
+    },
+    {
+      "type": "function",
+      "name": "consumeConsequence",
+      "stateMutability": "nonpayable",
+      "inputs": [
+        { "name": "caseId", "type": "bytes32" },
+        { "name": "consequenceId", "type": "bytes32" }
+      ],
+      "outputs": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://doverlabs.xyz/schema/rails/chain-intent.schema.json",
+  "title": "Dover Labs Unsigned Chain Intent (dover.chain-intent/1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "category",
+    "adapter",
+    "protocol",
+    "action",
+    "unsignedOnly",
+    "network",
+    "target",
+    "payload",
+    "intentDigest"
+  ],
+  "properties": {
+    "schema": { "const": "dover.chain-intent/1" },
+    "category": { "const": "chain" },
+    "adapter": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "protocol": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "action": { "type": "string", "minLength": 1 },
+    "unsignedOnly": { "const": true },
+    "network": { "type": "string", "minLength": 1 },
+    "target": { "type": "string", "minLength": 1 },
+    "payload": { "type": "object" },
+    "intentDigest": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" }
+  }
+}

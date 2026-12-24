@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://doverlabs.xyz/schema/rails/storage-receipt.schema.json",
+  "title": "Dover Labs Content-Addressed Storage Receipt (dover.storage-receipt/1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "category",
+    "adapter",
+    "contentSha256",
+    "byteLength",
+    "locator",
+    "proof",
+    "receiptDigest"
+  ],
+  "properties": {
+    "schema": { "const": "dover.storage-receipt/1" },
+    "category": { "const": "storage" },
+    "adapter": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "contentSha256": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "byteLength": { "type": "integer", "minimum": 0 },
+    "locator": { "type": "string", "minLength": 1 },
+    "mediaType": { "type": "string" },
+    "proof": { "type": "object" },
+    "receiptDigest": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" }
+  }
+}

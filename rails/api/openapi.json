@@ -1,0 +1,14 @@
+{
+  "openapi": "3.1.0",
+  "info": { "title": "Rito Core v1 Opt-In Verification API", "version": "1.0.0-rc2", "license": { "name": "Apache-2.0" } },
+  "paths": {
+    "/health": { "get": { "summary": "Stateless liveness check", "responses": { "200": { "description": "OK" } } } },
+    "/rails/manifest.json": { "get": { "summary": "Neutral rail manifest (dover.rail/1)", "responses": { "200": { "description": "OK" } } } },
+    "/v1/capabilities": { "get": { "summary": "List opt-in rail categories and nested adapters", "responses": { "200": { "description": "OK" } } } },
+    "/v1/verify/window": { "post": { "summary": "Verify bounded dispute window finality", "responses": { "200": { "description": "OK" } } } },
+    "/v1/verify/receipt": { "post": { "summary": "Verify chain finality receipt offline", "responses": { "200": { "description": "OK" } } } },
+    "/v1/prepare/tx": { "post": { "summary": "Prepare unsigned dispute-gate transaction intent", "responses": { "200": { "description": "OK" } } } },
+    "/v1/prepare/storage": { "post": { "summary": "Prepare unsigned storage intent", "responses": { "200": { "description": "OK" } } } },
+    "/v1/verify/storage": { "post": { "summary": "Verify storage receipt offline", "responses": { "200": { "description": "OK" } } } }
+  }
+}

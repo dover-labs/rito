@@ -1,0 +1,160 @@
+{
+  "schema": "dover.rail/1",
+  "id": "dover.rito.rails",
+  "slug": "rito-rails",
+  "name": "Rito Core v1 Opt-In Rails",
+  "version": "1.0.0-rc2",
+  "license": "Apache-2.0",
+  "summary": "Opt-in MCP, stateless HTTP API, unsigned dispute-window chain, and storage rails for Rito.",
+  "description": "Deterministic bounded dispute-window verification, unsigned chain dispute intents, and content-addressed procedure/receipt storage.",
+  "author": {
+    "name": "Dover Labs",
+    "url": "https://doverlabs.xyz"
+  },
+  "repository": "https://github.com/dover-labs/rito",
+  "privacyNote": "Offline and read-only by default. Never generates keys, never holds spend keys, and never broadcasts transactions.",
+  "entrypoints": {
+    "mcpStdio": {
+      "transport": "mcp_stdio",
+      "command": "node",
+      "args": [
+        "rails/agentic/mcp-server.mjs",
+        "--offline",
+        "--read-only"
+      ]
+    },
+    "mcpHttp": {
+      "transport": "mcp_http",
+      "defaultUrl": "http://127.0.0.1:4312/mcp"
+    },
+    "cliJson": {
+      "transport": "cli_json",
+      "command": "node",
+      "args": [
+        "rails/agentic/cli.mjs",
+        "--json",
+        "--offline"
+      ]
+    },
+    "httpApi": {
+      "transport": "http_json",
+      "command": "node",
+      "args": [
+        "rails/api/http-server.mjs"
+      ],
+      "openapi": "rails/api/openapi.json"
+    }
+  },
+  "capabilities": {
+    "readOnlyDefault": true,
+    "network": "none",
+    "airGapCompatible": true,
+    "filesystem": "read_scoped",
+    "spawnsProcess": false,
+    "backgroundWork": "none",
+    "touchesCrypto": true,
+    "unsignedOnly": true,
+    "noSpendKeys": true,
+    "inAppKeyGeneration": false,
+    "writeRequiresApproval": true,
+    "mutatingVerbs": [
+      "store_blob_local"
+    ],
+    "approvalLockFor": [
+      "anchor*",
+      "broadcast*",
+      "publish*",
+      "send*",
+      "sign*",
+      "spend*",
+      "store*",
+      "submit*",
+      "transfer*",
+      "withdraw*"
+    ]
+  },
+  "categories": {
+    "agentic": [
+      "mcp",
+      "cli-json"
+    ],
+    "api": [
+      "http"
+    ],
+    "chain": [
+      "evm",
+      "sui",
+      "bitcoin",
+      "solana"
+    ],
+    "storage": [
+      "local-cas",
+      "walrus",
+      "ipfs",
+      "arweave",
+      "filecoin"
+    ],
+    "metering": [
+      "x402",
+      "l402"
+    ]
+  },
+  "tools": [
+    {
+      "name": "list_rails_capabilities",
+      "summary": "List opt-in rail categories and nested adapters.",
+      "mutating": false,
+      "readOnlyHint": true,
+      "openWorldHint": false
+    },
+    {
+      "name": "verify_dispute_window",
+      "summary": "Evaluate bounded dispute-window finality in integer time.",
+      "mutating": false,
+      "readOnlyHint": true,
+      "openWorldHint": false
+    },
+    {
+      "name": "prepare_dispute_tx",
+      "summary": "Build unsigned dispute-gate transaction intent.",
+      "mutating": false,
+      "readOnlyHint": true,
+      "openWorldHint": false
+    },
+    {
+      "name": "verify_chain_receipt",
+      "summary": "Verify dispute finality receipt offline.",
+      "mutating": false,
+      "readOnlyHint": true,
+      "openWorldHint": false
+    },
+    {
+      "name": "prepare_storage_put_intent",
+      "summary": "Prepare unsigned storage intent for procedures or zk receipts.",
+      "mutating": false,
+      "readOnlyHint": true,
+      "openWorldHint": false
+    },
+    {
+      "name": "verify_storage_receipt",
+      "summary": "Verify content-addressed storage receipt offline.",
+      "mutating": false,
+      "readOnlyHint": true,
+      "openWorldHint": false
+    },
+    {
+      "name": "store_blob_local",
+      "summary": "Write blob into a scoped local content-addressed store.",
+      "mutating": true,
+      "readOnlyHint": false,
+      "openWorldHint": false
+    }
+  ],
+  "tags": [
+    "dispute-windows",
+    "finality",
+    "zk-receipts",
+    "unsigned-intents"
+  ],
+  "digestSha256": "5ca377a7f85e429a5c192805b9cc651e774aef6ceb9e71aee283210459acd896"
+}
